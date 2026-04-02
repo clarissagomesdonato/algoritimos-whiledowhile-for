@@ -1,5 +1,6 @@
 //clarissa gomes donato
-   
+import java.util.Scanner;
+
 public class Para1 {
     public static void main(String[] args) {
 
